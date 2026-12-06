@@ -12,7 +12,7 @@
 [![Kotlin](https://img.shields.io/badge/Kotlin-43A5D7?style=flat&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 
 <!-- STATS:START -->
-**13** publics · **9** privés
+**15** publics · **9** privés
 
 <!-- PRIVATE_STATS: {"count":9,"verified_on":"2026-10-07"} -->
 <!-- STATS:END -->
@@ -24,6 +24,7 @@
 | :--- | :--- |
 | [Create-New-Industry](https://github.com/algorythmice/Create-New-Industry) | Java |
 | [Mini3DEngine](https://github.com/algorythmice/Mini3DEngine) | Kotlin |
+| [NumBoot](https://github.com/algorythmice/NumBoot) | C\+\+ |
 | [pronotekt](https://github.com/algorythmice/pronotekt) | Kotlin |
 | [PronoteMoyenne](https://github.com/algorythmice/PronoteMoyenne) | Kotlin |
 | [RPG](https://github.com/algorythmice/RPG) | C\# |
@@ -31,7 +32,7 @@
 | [VoxelEngine](https://github.com/algorythmice/VoxelEngine) | Java |
 
 <details>
-<summary>Autres dépôts / Other repositories (6)</summary>
+<summary>Autres dépôts / Other repositories (7)</summary>
 
 - [algorythmice](https://github.com/algorythmice/algorythmice) — profil / profile
 - [hisqool\_manager](https://github.com/algorythmice/hisqool_manager) — fork
@@ -39,6 +40,7 @@
 - [pronotepy](https://github.com/algorythmice/pronotepy) — fork
 - [SimCityBuildItBot](https://github.com/algorythmice/SimCityBuildItBot) — fork
 - [werkzeug](https://github.com/algorythmice/werkzeug) — fork
+- [Wirehax](https://github.com/algorythmice/Wirehax) — fork
 
 </details>
 <!-- PROJECTS:END -->
