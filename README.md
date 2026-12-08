@@ -1,10 +1,9 @@
 <p align="center">
   <img src="assets/algorythmice.gif" alt="Algorythmice" width="650">
 </p>
-
-Étudiant. Je code surtout en Python et Kotlin, et je m'intéresse à la cybersécurité et à l'IA.
-
-<sub>Student. Mostly Python and Kotlin. Interested in cybersecurity and AI.</sub>
+Etudes : Lycée Terminale Générale
+Langages : Python, Kotlin, C++
+Domaines d'intérêt : Rétro-ingénierie, Cybersécurité, Intelligence Artificielle
 
 [![Java](https://img.shields.io/badge/Java-7CD5F5?style=flat&logo=openjdk&logoColor=0C1216)](https://www.java.com/)
 [![Python](https://img.shields.io/badge/Python-7CD5F5?style=flat&logo=python&logoColor=0C1216)](https://www.python.org/)
